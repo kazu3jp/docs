@@ -15,6 +15,12 @@ const sidebars = {
       collapsed: false,
       items: ['v2/terms', 'v2/privacy'],
     },
+    {
+      type: 'category',
+      label: 'インフラ(運用者向け)',
+      collapsed: false,
+      items: ['infra/index', 'infra/k8s-build', 'infra/k8s-pitfalls'],
+    },
   ],
 };
 
