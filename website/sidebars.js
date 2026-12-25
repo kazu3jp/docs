@@ -9,12 +9,11 @@ const sidebars = {
       id: 'usage/index',
       label: '使い方ガイド',
     },
-    // 規約類はバージョン単位(docs/v{N}/)で管理する
     {
       type: 'category',
-      label: '規約 (v2)',
+      label: '規約',
       collapsed: false,
-      items: ['v2/terms', 'v2/privacy'],
+      items: ['terms', 'privacy'],
     },
     {
       type: 'category',

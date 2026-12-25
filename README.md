@@ -7,31 +7,23 @@
 
 - 使い方ガイド: [https://launchs-org.github.io/docs/usage/](https://launchs-org.github.io/docs/usage/)
 - インフラ(運用者向け)の構築手順: [https://launchs-org.github.io/docs/infra/k8s-build/](https://launchs-org.github.io/docs/infra/k8s-build/)
-- launchs(v2)の利用規約: [https://launchs-org.github.io/docs/v2/terms/](https://launchs-org.github.io/docs/v2/terms/)
-- launchs(v2)のプライバシーポリシー: [https://launchs-org.github.io/docs/v2/privacy/](https://launchs-org.github.io/docs/v2/privacy/)
+- 利用規約: [https://launchs-org.github.io/docs/terms/](https://launchs-org.github.io/docs/terms/)
+- プライバシーポリシー: [https://launchs-org.github.io/docs/privacy/](https://launchs-org.github.io/docs/privacy/)
 
 ## ドキュメントの配置ルール(website/docs/ 配下)
 
 `website/docs/` がドキュメントの唯一の正(source of truth)です。
 サイトに載せる文書はここにだけ置き、リポジトリ直下など別の場所に複製を持たせません。
 
-### 常に最新を追う文書(ガイド・手順など)
+### 置き方
 
-使い方ガイドやインフラ手順のように「読者が見るべき最新の内容だけがあればよい」文書は、
-トピックごとのディレクトリを `website/docs/` 直下に切って置きます。
+文書はすべて「現行の内容」だけをサイトに載せます。バージョン(v1/v2/...)ごとの
+ディレクトリやファイルは作らず、サービスの仕様が変わったら文書をそのまま更新します。
+過去の文面が必要なときは git の履歴を見ます(利用規約やプライバシーポリシーも同じ方針です)。
 
-- 例: `usage/`(使い方ガイド)、`infra/`(インフラ)
-- バージョンごとのディレクトリ(v1/ v2/ ...)は作らず、内容は常に最新バージョンに合わせて更新する
+- トピックごとにディレクトリを切る: `usage/`(使い方ガイド)、`infra/`(インフラ)
+- 規約などトピックに属さない単発の文書は `docs/` 直下に置く: `terms.md`、`privacy.md`
 - 画像などのアセットは、そのトピックのディレクトリ内の `images/` に置く
-
-### バージョンごとに管理する文書(規約類)
-
-利用規約やプライバシーポリシーのように「そのバージョンの時点の文面に効力・意味がある」
-文書だけ、バージョン名のディレクトリ `website/docs/v{N}/` に置きます。
-
-- 例: `v2/terms.md`、`v2/privacy.md` → URL は `/v2/terms/`、`/v2/privacy/`
-- 新しいバージョンの規約を出すときは `v{N+1}/` ディレクトリを新設し、旧バージョンは過去版として残す
-  (サービス側や外部から参照されている URL を維持するため、移動・削除しない)
 
 ### サイドバー・ナビゲーション
 
